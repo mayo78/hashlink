@@ -234,7 +234,7 @@ typedef uint16_t uchar;
 #	define USTR(str)	u##str
 #else
 #	include <stdarg.h>
-#if defined(HL_IOS) || defined(HL_TVOS) || defined(HL_MAC)
+#if defined(HL_IOS) || defined(HL_TVOS) || defined(HL_MAC) || defined(HL_NX)
 #include <stddef.h>
 #include <stdint.h>
 #if !defined(__cplusplus) || __cplusplus < 201103L
